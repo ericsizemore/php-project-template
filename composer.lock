@@ -4099,16 +4099,16 @@
         },
         {
             "name": "psalm/plugin-phpunit",
-            "version": "1.6.0",
+            "version": "1.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/psalm-plugin-phpunit.git",
-                "reference": "270eaefb9da84ead79ea9b105d09133c1f640acd"
+                "reference": "a461ac67d9053d192a566dd9befd841dc11b79ec"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/270eaefb9da84ead79ea9b105d09133c1f640acd",
-                "reference": "270eaefb9da84ead79ea9b105d09133c1f640acd",
+                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/a461ac67d9053d192a566dd9befd841dc11b79ec",
+                "reference": "a461ac67d9053d192a566dd9befd841dc11b79ec",
                 "shasum": ""
             },
             "require": {
@@ -4123,6 +4123,7 @@
                 "phpunit/phpunit": "<12.0"
             },
             "require-dev": {
+                "alies-dev/psalm-tester": "dev-feat/tester-1.1-adoption as 1.0.0",
                 "friendsofphp/php-cs-fixer": "^3.88",
                 "phpspec/prophecy-phpunit": "^2.5",
                 "phpunit/phpunit": "^12.0 || ^13.0"
@@ -4156,8 +4157,8 @@
                 "issues": "https://github.com/psalm/psalm-plugin-phpunit/issues",
                 "source": "https://github.com/psalm/psalm-plugin-phpunit"
             },
-            "time": "2026-12-27T22:41:15+00:00",
-            "published-time": "2026-12-28T01:07:16+00:00"
+            "time": "2026-12-28T11:28:41+00:00",
+            "published-time": "2026-12-28T11:30:25+00:00"
         },
         {
             "name": "psalm/plugin-symfony",
