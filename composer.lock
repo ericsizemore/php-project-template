@@ -4099,16 +4099,16 @@
         },
         {
             "name": "psalm/plugin-phpunit",
-            "version": "1.5.0",
+            "version": "1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/psalm-plugin-phpunit.git",
-                "reference": "6ea2ec3c0f063fb7910dcd3446d15eab85e281d3"
+                "reference": "270eaefb9da84ead79ea9b105d09133c1f640acd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/6ea2ec3c0f063fb7910dcd3446d15eab85e281d3",
-                "reference": "6ea2ec3c0f063fb7910dcd3446d15eab85e281d3",
+                "url": "https://api.github.com/repos/psalm/psalm-plugin-phpunit/zipball/270eaefb9da84ead79ea9b105d09133c1f640acd",
+                "reference": "270eaefb9da84ead79ea9b105d09133c1f640acd",
                 "shasum": ""
             },
             "require": {
@@ -4120,12 +4120,12 @@
             "conflict": {
                 "phpspec/prophecy": "<1.20.0",
                 "phpspec/prophecy-phpunit": "<2.3.0",
-                "phpunit/phpunit": "<11.0"
+                "phpunit/phpunit": "<12.0"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.88",
                 "phpspec/prophecy-phpunit": "^2.5",
-                "phpunit/phpunit": "^11.0 || ^12.0 || ^13.0"
+                "phpunit/phpunit": "^12.0 || ^13.0"
             },
             "type": "psalm-plugin",
             "extra": {
@@ -4156,8 +4156,8 @@
                 "issues": "https://github.com/psalm/psalm-plugin-phpunit/issues",
                 "source": "https://github.com/psalm/psalm-plugin-phpunit"
             },
-            "time": "2026-12-27T16:35:45+00:00",
-            "published-time": "2026-12-27T16:36:35+00:00"
+            "time": "2026-12-27T22:41:15+00:00",
+            "published-time": "2026-12-28T01:07:16+00:00"
         },
         {
             "name": "psalm/plugin-symfony",
